@@ -110,9 +110,14 @@ The skill is automatically invoked when you mention Roblox, Luau, game developme
 - "Optimize this game for mobile"
 - "Add a shop system with GamePasses"
 
-## Installation
+## Download and Installation
 
-Already installed at `~/.claude/skills/roblox-game/`. The skill is detected automatically by Claude Code.
+[Download the skill as a ZIP](https://github.com/brockmartin/roblox-game-skill/archive/refs/heads/main.zip) from the latest `main` branch. After extracting it, rename the `roblox-game-skill-main` folder to `roblox-game` and move it to either:
+
+- `~/.claude/skills/roblox-game/` for user-wide installation
+- `.claude/skills/roblox-game/` in your project for project-local installation
+
+Keep `SKILL.md`, `references/`, `templates/`, and `workflows/` together in that folder; Claude Code loads the skill automatically.
 
 ## Design Documents
 
